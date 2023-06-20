@@ -1,5 +1,3 @@
-# Getting Started
-
 Welcome to the Getting Started guide for OpenDTS. This page will walk you through the prerequisites, installation, configuration, and initial setup to get OpenDTS up and running.
 
 ## Prerequisites
