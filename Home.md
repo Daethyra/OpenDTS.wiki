@@ -4,8 +4,8 @@ OpenDTS is a real-time domestic terrorism threat detector that aims to identify 
 
 ## Table of Contents
 
-- [Project Overview](Project-Overview)
-- [Roadmap](Roadmap)
+- [Project Overview](Project-Overview): Learn more about what OpenDTS is and why it's important.
+- [Roadmap](Roadmap): Take a look at the project's milestones and future plans.
 
 ## What is OpenDTS?
 
@@ -14,12 +14,6 @@ OpenDTS (Domestic Threat Scanner) is designed to monitor social media streams, f
 ## Why OpenDTS?
 
 In an age where information spreads rapidly through social media, it's crucial to have tools that can identify and mitigate potential threats in real-time. OpenDTS aims to provide insights that can be used to better understand and address these threats.
-
-## Quick Links
-
-- [Project Overview](Project-Overview): Learn more about what OpenDTS is and why it's important.
-- [Roadmap](Roadmap): Take a look at the project's milestones and future plans.
-- [Getting Started](Getting-Started): Find out how to set up and run OpenDTS.
 
 ## Contributing
 
