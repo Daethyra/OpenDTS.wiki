@@ -6,7 +6,6 @@ OpenDTS is a real-time domestic terrorism threat detector that aims to identify 
 
 - [Project Overview](Project-Overview)
 - [Roadmap](Roadmap)
-- [Getting Started](Getting-Started)
 
 ## What is OpenDTS?
 
